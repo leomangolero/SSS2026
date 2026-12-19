@@ -5,7 +5,7 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends git \
     && rm -rf /var/lib/apt/lists/*
 
-RUN git clone https://github.com/leomangolero/SomeBankingApp.git   
+RUN git clone -b develop https://github.com/mmenapace/SomeBankingApp.git
 
 WORKDIR /app/SomeBankingApp/backend
 RUN pip install --no-cache-dir -r requirements.txt

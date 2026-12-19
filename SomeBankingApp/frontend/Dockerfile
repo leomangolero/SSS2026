@@ -4,7 +4,7 @@ WORKDIR /app
 
 RUN apk add --no-cache git
 
-RUN git clone https://github.com/leomangolero/SomeBankingApp.git 
+RUN git clone -b develop https://github.com/mmenapace/SomeBankingApp.git
 
 WORKDIR /app/SomeBankingApp/frontend
 
